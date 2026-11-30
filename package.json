@@ -1,1 +1,7 @@
-{ "name": "selwyn-request-form", "private": true, "dependencies": { "@netlify/blobs": "^8.1.0" } }
+{
+  "name": "selwyn-request-form",
+  "private": true,
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
